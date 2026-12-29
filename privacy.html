@@ -63,6 +63,7 @@
       <tr><td>Ask by voice</td><td>The audio recording of your question</td><td>Our server, then Groq to turn it into text</td></tr>
       <tr><td>Import a screenshot</td><td>The screenshot image</td><td>Our server, then Anthropic to read the holdings from it</td></tr>
       <tr><td>Search for a fund</td><td>The text you type in the search</td><td>Our server, to search our fund list</td></tr>
+      <tr><td>Request a fund</td><td>The fund's name, its ISIN or ticker if known, and the investment platform you chose in Settings, if any</td><td>Our database, not linked to you</td></tr>
       <tr><td>Sign in with Apple (optional)</td><td>Your name and email from Apple</td><td>Our database</td></tr>
       <tr><td>Subscribe</td><td>Your purchase and subscription status</td><td>Apple and RevenueCat, and our database</td></tr>
     </table>
@@ -70,7 +71,7 @@
     <p>We never sell your information, we do not show adverts, and Arken never connects to your bank or investment platform.</p>
 
     <h2>2. Information stored on your phone</h2>
-    <p>The information you enter is stored only on your phone: your first name, your holdings (for example fund names, values, charges, tax wrappers, purchase prices and dates), your goals, your currency and app settings, and your Ask Arken conversations. We do not keep a copy, whether or not you have an account. It is included in your iPhone's own backup if you use one. It leaves your phone only when you use one of the features in section 3, and then only for that request.</p>
+    <p>The information you enter is stored only on your phone: your first name, your holdings (for example fund names, values, charges, tax wrappers, purchase prices and dates), your goals, your currency and app settings, and your Ask Arken conversations. We do not keep a copy of your portfolio, whether or not you have an account. It is included in your iPhone's own backup if you use one. It leaves your phone only when you use one of the features in section 3, and then only for that request. The one exception is "Request a fund": we keep the fund and platform you send, without any link to you.</p>
 
     <h2>3. Information that leaves your phone</h2>
 
@@ -86,8 +87,11 @@
     <h3>Fund search</h3>
     <p>When you search for a fund, the text you type is sent to our server to search our list of funds. If our server cannot be reached, the app searches a copy of the list stored on your phone.</p>
 
+    <h3>Request a fund</h3>
+    <p>If you ask us to add a fund we do not cover, we store the fund's name, its ISIN or ticker if known, and the investment platform you chose in Settings, if any, in our database, with a count of how often that fund has been requested. This is not linked to you: we do not store your name, account or IP address with it, or what your holding is worth.</p>
+
     <h3>Accounts (Sign in with Apple)</h3>
-    <p>An account is optional. If you sign in with Apple, we receive your name and email address from Apple. If you choose "Hide My Email", we receive a private relay address instead of your real one. We use these to identify your account and to contact you about it, for example about your subscription. We also keep a record of your sign-in sessions, including the IP address and type of device used, how many free questions you have used, and whether you are in a trial. Your holdings and goals are not stored with your account.</p>
+    <p>An account is optional. If you sign in with Apple, we receive your name and email address from Apple. If you choose "Hide My Email", we receive a private relay address instead of your real one. We use these to identify your account and to contact you about it, for example about your subscription. We also keep a record of your sign-in sessions, including the IP address and type of device used, how many free questions, screenshot imports and voice recordings you have used, and whether you are in a trial. Your holdings and goals are not stored with your account.</p>
 
     <h3>Subscriptions</h3>
     <p>Purchases are made through Apple. We use RevenueCat to check whether a subscription is active. RevenueCat receives your purchase details and an app user ID; Apple does not give us your payment details. If you are signed in, we record your subscription status in our database.</p>
@@ -102,7 +106,7 @@
     <p>We use the following service providers. They process your information only to provide their service to us.</p>
     <ul>
       <li><strong>Cloudflare</strong> runs our server on its global network. Your requests are usually handled in a Cloudflare data centre close to you.</li>
-      <li><strong>Neon</strong> hosts our account database, in London (United Kingdom).</li>
+      <li><strong>Neon</strong> hosts our database (accounts and fund requests), in London (United Kingdom).</li>
       <li><strong>Anthropic</strong> provides the AI model for Ask Arken and screenshot import. Under its commercial terms, Anthropic does not use this information to train its models.</li>
       <li><strong>Groq</strong> turns voice recordings into text. Groq does not keep recordings by default, and may keep them for up to 30 days only to investigate errors or abuse.</li>
       <li><strong>RevenueCat</strong> manages subscription status.</li>
@@ -126,6 +130,7 @@
       <li><strong>On your phone:</strong> until you delete it in the app, or delete the app.</li>
       <li><strong>Your account:</strong> until you delete your account.</li>
       <li><strong>Sign-in sessions:</strong> up to 30 days after you last use the app.</li>
+      <li><strong>Fund requests:</strong> kept, without any link to you, so we can decide which funds to add.</li>
       <li><strong>Server technical records and feedback ratings:</strong> kept for a short time in our hosting provider's logs, then deleted automatically.</li>
       <li><strong>Questions, voice recordings and screenshots:</strong> not kept by us after your request has been answered. Groq does not keep voice recordings by default (see section 4). Anthropic may keep requests for a limited period for safety and abuse monitoring, as set out in its commercial terms, and then deletes them.</li>
     </ul>
@@ -138,7 +143,7 @@
     <ul>
       <li><strong>Delete your account:</strong> Profile → Account → Delete account. This permanently deletes your account and everything we hold about it. Your holdings stay on your phone until you remove them. A subscription is billed by Apple and is cancelled separately in iOS Settings.</li>
       <li><strong>Use Arken without an account:</strong> everything except Ask Arken (including voice questions) and screenshot import works without one.</li>
-      <li><strong>Avoid sending information:</strong> you can choose not to use Ask Arken, voice questions or screenshot import.</li>
+      <li><strong>Avoid sending information:</strong> you can choose not to use Ask Arken, voice questions, screenshot import or "Request a fund".</li>
     </ul>
     <p>If you are unhappy with how we handle your information, please contact us first. You can also complain to the Information Commissioner's Office at <a href="https://ico.org.uk">ico.org.uk</a>.</p>
 
